@@ -6,7 +6,7 @@
   "out": "factory/rosewood/x.vstai",
   "guiFile": "factory/rosewood/gui.html",
   "publishedAt": 1798416000000,
-  "theme": { "accent": "#d8b25a", "accent2": "#8a6420" },
+  "theme": { "accent": "#cfd4dc", "accent2": "#6d727c" },
   "params": [
     { "name": "Style", "index": 0, "min": 0, "max": 16, "default": 0 },
     { "name": "Resonance", "index": 1, "min": 0, "max": 1, "default": 0.5 },

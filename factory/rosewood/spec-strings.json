@@ -7,8 +7,8 @@
   "guiFile": "factory/rosewood/gui-strings.html",
   "publishedAt": 1798502400000,
   "theme": {
-    "accent": "#d8b25a",
-    "accent2": "#8a6420"
+    "accent": "#cfd4dc",
+    "accent2": "#6d727c"
   },
   "params": [
     { "name": "Section", "index": 0, "min": 0, "max": 10, "default": 0 },
