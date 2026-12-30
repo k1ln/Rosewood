@@ -1,0 +1,13 @@
+{
+  "name": "rosewood",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "build": "node factory/rosewood/pack.mjs",
+    "test": "node factory/rosewood/tests/params.mjs && node factory/rosewood/tests/strings.mjs && node factory/rosewood/tests/playing.mjs && node factory/rosewood/tests/ensemble.mjs"
+  },
+  "devDependencies": {
+    "assemblyscript": "^0.27.30"
+  }
+}

@@ -1,0 +1,6 @@
+assembly.ts
+strings.ts
+*.wasm
+test.html
+*.vstai
+demo/
